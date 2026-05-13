@@ -1400,11 +1400,12 @@
 
       #map {
         width: 100%;
+        max-width: 1200px;
         height: 500px;
         border-radius: 20px;
         overflow: hidden;
         margin-bottom: 50px;
-        box-shadow: 0 10px 10px rgba(0, 0, 0, 0.3);
+        box-shadow: 0 4px 4px rgba(0, 0, 0, 0.3);
       }
     </style>
     <style>
@@ -1468,9 +1469,9 @@
           >
             📔 Refleksi
           </button>
-          <button class="nav-btn" id="rekkapBtn" onclick="showLoginModal()">
+          <!-- <button class="nav-btn" id="rekkapBtn" onclick="showLoginModal()">
             👨‍🏫 Rekap Guru
-          </button>
+          </button> -->
         </nav>
       </header>
       <main>
@@ -2206,7 +2207,9 @@
                 Pelajari 4 Modul Penting tentang Keutuhan Wilayah NKRI
               </p>
               <!-- PETA LEAFLET -->
-              <div id="map"></div>
+              <div class="w-full flex items-center justify-center">
+                <div id="map"></div>
+              </div>
               <div class="modules-wrapper">
                 <div class="module-sidebar" id="moduleSidebar"></div>
                 <div class="module-content-area" id="moduleContentArea"></div>
@@ -7008,7 +7011,7 @@
           markerZoomAnimation: false,
         });
 
-        map.setView([-1.5, 115], 5);
+        map.setView([-1.5, 118], 5);
 
         L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
           attribution: "&copy; OpenStreetMap & CartoDB",
